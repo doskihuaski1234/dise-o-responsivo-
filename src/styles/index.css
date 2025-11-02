@@ -1,0 +1,33 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------
+   📱 Documentación de Responsividad
+   - Mobile first: por defecto aplicamos estilos para móvil (≤600px aprox).
+   - sm: >= 640px (se acerca a tablet pequeña)
+   - md: >= 768px (tablet)
+   - lg: >= 1024px (escritorio)
+   - xl: >= 1280px
+   - 2xl: >= 1536px
+
+   Ejemplos usados en el proyecto:
+   - grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3  → 
+     1 columna en móvil, 2 en tablet, 3 en escritorio.
+   - hidden md:flex → oculta en móvil, muestra en >=768px.
+   - text-xl md:text-2xl lg:text-3xl → tipografía escalar en pantallas más grandes.
+------------------------------ */
+
+:root {
+  --ring: theme(colors.brand.DEFAULT);
+}
+
+/* Animación sutil para hover en tarjetas */
+.card-hover {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.1);
+}
